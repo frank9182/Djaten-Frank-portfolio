@@ -50,7 +50,7 @@
                 <p class="hero-greeting" data-en="Hello, I'm" data-fr="Bonjour, je suis">Hello, I'm</p>
                 <h1 class="hero-name">Frank Darnel<br/>DJATEN NGUEDJAN</h1>
                 <h2 class="hero-title" data-en="Information Systems Engineer & Odoo Developer" data-fr="Ingénieur des Systèmes d'Information & Développeur Odoo">Information Systems Engineer & Odoo Developer</h2>
-                <p class="hero-subtitle" data-en="Specialized in ERP systems, business process automation, and digital transformation" data-fr="Spécialisé dans les systèmes ERP, l'automatisation des processus métier et la transformation numérique">Specialized in ERP systems, business process automation, and digital transformation</p>
+                <p class="hero-subtitle" data-en="Specialized in ERP systems, business process automation, and digital transformation" data-fr="Spécialisé dans les systèmes ERP, l'automatisation des processus métier et la transformation digitale">Specialized in ERP systems, business process automation, and digital transformation</p>
                 <div class="hero-buttons">
                     <a href="#projects" class="btn btn-primary" data-en="View My Work" data-fr="Voir Mes Réalisations">View My Work</a>
                     <a href="#contact" class="btn btn-secondary" data-en="Contact Info" data-fr="Informations de Contact">Contact Info</a>
@@ -90,7 +90,7 @@
                         </div>
                         <div class="info-content">
                             <p class="info-label" data-en="Availability" data-fr="Disponibilité">Availability</p>
-                            <p class="info-value" data-en="Open to remote work" data-fr="Ouvert au travail à distance">Open to remote work</p>
+                            <p class="info-value" data-en="Open to remote work" data-fr="Ouvert au télétravail">Open to remote work</p>
                         </div>
                     </div>
                     <div class="info-card">
@@ -133,6 +133,7 @@
                         </div>
                         <p class="experience-description" data-en="Working on enterprise ERP systems, financial automation, system integration, and business process digitalization." data-fr="Travail sur les systèmes ERP d'entreprise, l'automatisation financière, l'intégration de systèmes et la digitalisation des processus métier.">Working on enterprise ERP systems, financial automation, system integration, and business process digitalization.</p>
                         <ul class="experience-achievements">
+                            <li data-en="Developed a Business Intelligence Dashboard that manages day-to-day business data, such as accounting and sales." data-fr="Développement d'un tableau de bord décisionnel gérant les données quotidiennes, telles que la comptabilité et les ventes.">Developed a Business Intelligence Dashboard that manages day-to-day business data, such as accounting and sales.</li>
                             <li data-en="Fixed core filtering and grouping logic in ticket management workflows" data-fr="Correction de la logique de filtrage et de regroupement dans les workflows de gestion des tickets">Fixed core filtering and grouping logic in ticket management workflows</li>
                             <li data-en="Designed custom Odoo module for partial payment distribution and reconciliation" data-fr="Conception d'un module Odoo personnalisé pour la distribution et le rapprochement des paiements partiels">Designed custom Odoo module for partial payment distribution and reconciliation</li>
                             <li data-en="Implemented full WhatsApp Business API integration with Meta platform" data-fr="Intégration complète de l'API WhatsApp Business avec la plateforme Meta">Implemented full WhatsApp Business API integration with Meta platform</li>
@@ -307,7 +308,46 @@
                 <h2 class="section-title" data-en="Featured Projects" data-fr="Projets Principaux">Featured Projects</h2>
             </div>
             <div class="projects-grid">
-                <!-- Project 1 -->
+                <!-- Project 1: CAMTRACK Dashboard (NEW) -->
+                <div class="project-card project-featured">
+                    <div class="project-image-gallery">
+                        <div class="gallery-container">
+                            <div class="gallery-slides">
+                                <img src="images/project1_Screenshot_128.png" alt="CAMTRACK Dashboard - Main View" class="gallery-slide active">
+                                <img src="images/project1_Screenshot_129.png" alt="CAMTRACK Dashboard - Accounting Dashboard" class="gallery-slide">
+                                <img src="images/project1_Screenshot_130.png" alt="CAMTRACK Dashboard - Financial Recovery" class="gallery-slide">
+                                <img src="images/project1_Screenshot_131.png" alt="CAMTRACK Dashboard - Financial Ratios" class="gallery-slide">
+                                <img src="images/project1_Screenshot_132.png" alt="CAMTRACK Dashboard - Commercial Dashboard" class="gallery-slide">
+                            </div>
+                            <button class="gallery-btn gallery-prev" onclick="changeSlide(-1, this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                            </button>
+                            <button class="gallery-btn gallery-next" onclick="changeSlide(1, this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="gallery-dots" id="galleryDots0"></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-badge" data-en="Featured Project" data-fr="Projet Vedette">Featured Project</div>
+                        <h3 class="project-title" data-en="CAMTRACK - Enterprise Analytics Dashboard" data-fr="CAMTRACK - Tableau de Bord Analytique d'Entreprise">CAMTRACK - Enterprise Analytics Dashboard</h3>
+                        <p class="project-description" data-en="Comprehensive enterprise dashboard system featuring real-time financial analytics, accounting KPIs, and commercial metrics. Includes interactive data visualization with charts and graphs, multi-dimensional filtering, financial ratio analysis, and automated reporting. Built to provide executives and managers with actionable business intelligence and performance tracking." data-fr="Système de tableau de bord d'entreprise complet avec analyses financières en temps réel, KPIs comptables et métriques commerciales. Comprend la visualisation interactive des données avec graphiques, filtrage multidimensionnel, analyse des ratios financiers et reporting automatisé. Conçu pour fournir aux dirigeants et managers une intelligence d'affaires actionnable et un suivi des performances.">Comprehensive enterprise dashboard system featuring real-time financial analytics, accounting KPIs, and commercial metrics. Includes interactive data visualization with charts and graphs, multi-dimensional filtering, financial ratio analysis, and automated reporting. Built to provide executives and managers with actionable business intelligence and performance tracking.</p>
+                        <div class="project-tags">
+                            <span class="tag">Odoo</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">PostgreSQL</span>
+                            <span class="tag">Data Analytics</span>
+                            <span class="tag">Chart.js</span>
+                            <span class="tag">Business Intelligence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
                 <div class="project-card">
                     <!-- <div class="project-image-placeholder">
                         <svg class="icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -331,7 +371,7 @@
                     </div>
                 </div>
 
-                <!-- Project 2 -->
+                <!-- Project 3 -->
                 <div class="project-card">
                     <!-- <div class="project-image-placeholder">
                         <svg class="icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -356,7 +396,7 @@
                     </div>
                 </div>
 
-                <!-- Project 3 -->
+                <!-- Project 4 -->
                 <div class="project-card">
                     <!-- <div class="project-image-placeholder">
                         <svg class="icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -380,8 +420,29 @@
                     </div>
                 </div>
 
-                <!-- Project 4 -->
-                <div class="project-card">
+                <!-- Project 5 -->
+                <div class="project-card project-featured">
+                    <div class="project-image-gallery">
+                        <div class="gallery-container">
+                            <div class="gallery-slides">
+                                <img src="images/project2_Screenshot_133.png" alt="INOV MARKET Website - Home page" class="gallery-slide active">
+                                <img src="images/project2_Screenshot_134.png" alt="INOV MARKET Website - Category" class="gallery-slide">
+                                <img src="images/project2_Screenshot_135.png" alt="INOV MARKET Website - Women Menu" class="gallery-slide">
+                                <img src="images/project2_Screenshot_136.png" alt="INOV MARKET Website - Travel Menu" class="gallery-slide">
+                            </div>
+                            <button class="gallery-btn gallery-prev" onclick="changeSlide(-1, this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                            </button>
+                            <button class="gallery-btn gallery-next" onclick="changeSlide(1, this)">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="gallery-dots" id="galleryDots0"></div>
+                    </div>
                     <!-- <div class="project-image-placeholder">
                         <svg class="icon-large" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                             <polyline points="16 18 22 12 16 6"></polyline>

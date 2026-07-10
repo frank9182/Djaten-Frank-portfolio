@@ -22,6 +22,7 @@ document.addEventListener('DOMContentLoaded', function() {
     initSmoothScroll();
     initScrollEffects();
 });
+    initGallery();
 
 // Initialize Language
 function initLanguage() {
@@ -203,3 +204,97 @@ window.addEventListener('afterprint', function() {
         el.style.display = '';
     });
 });
+
+// ============================================================
+// Image Gallery/Carousel for Projects
+// ============================================================
+let currentSlideIndex = 0;
+
+function initGallery() {
+    // initialize dots for each gallery
+    const galleries = document.querySelectorAll('.project-image-gallery');
+    galleries.forEach((gallery, galleryIndex) => {
+        const slides = gallery.querySelectorAll('.gallery-slide');
+        const dotsContainer = gallery.querySelector('.gallery-dots');
+
+        if (dotsContainer && slides.length > 0) {
+            // Create dots
+            slides.forEach((slide, index) => {
+                const dot = document.createElement('span');
+                dot.className = 'gallery-dot' + (index === 0 ? ' active' : '');
+                dot.onclick = () => goToSlide(index, gallery);
+                dotsContainer.appendChild(dot);
+            });
+        }
+    });
+
+    // Auto-play galleries
+    setInterval(autoPlayGallery, 5000);
+}
+
+function changeSlide(direction, button) {
+    const gallery = button.closest('.project-image-gallery');
+    const slides = gallery.querySelectorAll('.gallery-slide');
+    const dots = gallery.querySelectorAll('.gallery-dot');
+
+    // Get current active slide
+    let currentIndex = 0;
+    slides.forEach((slide, index) => {
+        if (slide.classList.contains('active')) {
+            currentIndex = index;
+        }
+    });
+
+    // Calculates new Index
+    let newIndex = currentIndex + direction;
+    if (newIndex >= slides.length) newIndex = 0;
+    if (newIndex < 0) newIndex = slides.length - 1;
+
+    // Update slides
+    slides[currentIndex].classList.remove('active');
+    slides[newIndex].classList.add('active');
+
+    // Update dots
+    dots[currentIndex].classList.remove('active');
+    dots[newIndex].classList.add('active');
+}
+
+function goToSlide(index, gallery) {
+    const slides = gallery.querySelectorAll('.gallery-slide');
+    const dots = gallery.querySelectorAll('.gallery-dot');
+
+    // Remove all active classes
+    slides.forEach(slide => slide.classList.remove('active'));
+    dots.forEach(dot => dot.classList.remove('active'));
+
+    // Add active to selected
+    slides[index].classList.add('active');
+    dots[index].classList.add('active');
+}
+
+function autoPlayGallery() {
+    const galleries = document.querySelectorAll('.project-image-gallery');
+    galleries.forEach(gallery => {
+        const slides = gallery.querySelectorAll('.gallery-slide');
+        const dots = gallery.querySelectorAll('.gallery-dot');
+
+        if (slides.length === 0) return;
+
+        let currentIndex = 0;
+        slides.forEach((slide, index) => {
+            if (slide.classList.contains('active')) {
+                currentIndex = index;
+            }
+        });
+
+        let newIndex = (currentIndex + 1) % slides.length;
+
+        slides[currentIndex].classList.remove('active');
+        slides[newIndex].classList.add('active');
+
+        if (dots.length > 0) {
+            dots[currentIndex].classList.remove('active');
+            dots[newIndex].classList.add('active');
+        }
+    })
+}
